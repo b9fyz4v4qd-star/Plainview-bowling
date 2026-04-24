@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plainview Bowling Center</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f8;
+        color: #333;
+    }
+    header {
+        background: #1e2a38;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    nav {
+        background: #2f3e4d;
+        padding: 10px;
+        text-align: center;
+    }
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    .hero {
+        background: url('https://images.unsplash.com/photo-1517649763962-0c623066013b') center/cover no-repeat;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        text-shadow: 2px 2px 5px black;
+    }
+    .container {
+        padding: 40px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+    h2 {
+        color: #1e2a38;
+    }
+    .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    footer {
+        background: #1e2a38;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+    .btn {
+        display: inline-block;
+        background: #e63946;
+        color: white;
+        padding: 10px 20px;
+        margin-top: 10px;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+    .btn:hover {
+        background: #c92d3a;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Plainview Bowling Center</h1>
+    <p>Fun for Friends, Families, and Leagues in Plainview, Texas</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    Strike Up Some Fun!
+</div>
+
+<div class="container" id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to Plainview Bowling Center, your go-to destination for fun, entertainment, and friendly competition.
+        Whether you're here for a casual night out, a birthday party, or league play, we offer a welcoming atmosphere
+        for all ages.
+    </p>
+</div>
+
+<div class="container" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Open Bowling</h3>
+            <p>Enjoy a game anytime with family and friends.</p>
+        </div>
+        <div class="card">
+            <h3>Leagues</h3>
+            <p>Join one of our competitive or casual bowling leagues.</p>
+        </div>
+        <div class="card">
+            <h3>Parties & Events</h3>
+            <p>Perfect venue for birthdays, school events, and celebrations.</p>
+        </div>
+        <div class="card">
+            <h3>Snack Bar</h3>
+            <p>Grab delicious food and drinks while you bowl.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="hours">
+    <h2>Hours of Operation</h2>
+    <p>
+        Monday – Thursday: 3 PM – 10 PM<br>
+        Friday: 3 PM – 12 AM<br>
+        Saturday: 12 PM – 12 AM<br>
+        Sunday: 1 PM – 9 PM
+    </p>
+</div>
+
+<div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>
+        📍 Plainview, Texas<br>
+        📞 (806) 555-1234<br>
+        📧 info@plainviewbowling.com
+    </p>
+    <a href="#" class="btn">Book a Lane</a>
+</div>
+
+<footer>
+    <p>© 2026 Plainview Bowling Center | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
